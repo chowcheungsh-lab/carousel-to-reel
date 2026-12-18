@@ -1,0 +1,25 @@
+{
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "slides": [
+    {
+      "duration": 4.0,
+      "elements": [
+        {"type": "text", "text": "社區調查結果", "x": 80, "y": 240, "font_size": 84, "color": "#FFFFFF", "delay": 0.3, "duration": 0.8},
+        {"type": "number", "value": 76, "suffix": "％", "x": 80, "y": 480, "font_size": 200, "color": "#FFD400", "delay": 0.9, "duration": 1.2},
+        {"type": "text", "text": "受訪者表示睡眠不足", "x": 80, "y": 760, "font_size": 56, "color": "#FFFFFF", "delay": 1.6, "duration": 0.8}
+      ]
+    },
+    {
+      "duration": 4.0,
+      "elements": [
+        {"type": "text", "text": "邊個最受影響？", "x": 80, "y": 240, "font_size": 84, "color": "#FFFFFF", "delay": 0.3, "duration": 0.8},
+        {"type": "text", "text": "青少年", "x": 80, "y": 480, "font_size": 56, "color": "#FFFFFF", "delay": 0.9, "duration": 0.6},
+        {"type": "bar", "value": 71, "max": 100, "x": 80, "y": 580, "width": 920, "height": 40, "color": "#C8FA4A", "delay": 1.0, "duration": 1.0},
+        {"type": "text", "text": "照顧者", "x": 80, "y": 720, "font_size": 56, "color": "#FFFFFF", "delay": 1.5, "duration": 0.6},
+        {"type": "bar", "value": 47, "max": 100, "x": 80, "y": 820, "width": 920, "height": 40, "color": "#4AC8FA", "delay": 1.6, "duration": 1.0}
+      ]
+    }
+  ]
+}
